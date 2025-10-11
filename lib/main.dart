@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'screens/home_screen.dart';
+import 'screens/register_screen.dart';
 
 void main() {
   runApp(App());
@@ -7,9 +9,8 @@ void main() {
 class App extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    Scaffold homepage = Scaffold(appBar: AppBar(title: Text('Homepage')));
     return MaterialApp(
-      home: homepage,
+      home: RegisterScreen(),
       theme: ThemeData(
         appBarTheme: AppBarTheme(
           backgroundColor: Colors.red,
